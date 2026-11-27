@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-clerkfield",
-	"version": "0.1.2",
+	"version": "0.1.3",
 	"description": "n8n node for Clerkfield: verify U.S. businesses against official state registries and search UCC liens by business or lender.",
 	"license": "MIT",
 	"homepage": "https://clerkfield.com/docs",

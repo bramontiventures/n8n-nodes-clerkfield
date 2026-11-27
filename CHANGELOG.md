@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- README: links to the Clerkfield API, UCC search API, MCP setup, business monitoring and the Zapier and n8n guide. No functional changes.
+
 ## 0.1.1
 
 - Published from GitHub Actions with npm provenance (Trusted Publishing). No functional changes.

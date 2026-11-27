@@ -63,7 +63,17 @@ Built with the n8n node CLI and tested with n8n 1.x. The node has no runtime dep
 - [OpenAPI spec](https://clerkfield.com/openapi.json)
 - Support: hello@clerkfield.com
 
+## More
+
+- [Business verification API](https://clerkfield.com/api): Secretary of State business search in 50 states and D.C.
+- [UCC search API](https://clerkfield.com/ucc-search-api): UCC lien search by business name or secured party
+- [UCC lien search](https://clerkfield.com/ucc-lien-search): how lien search works, state by state
+- [MCP server](https://clerkfield.com/docs#mcp): setup for Claude and other AI assistants
+- [Business monitoring](https://clerkfield.com/business-monitoring): daily re-checks of funded businesses
+- [Guide: verify a business by API, Zapier or n8n](https://clerkfield.com/learn/verify-a-business-with-an-api)
+
 ## Version history
 
+- **0.1.3**: README links only; same functionality as 0.1.2.
 - **0.1.1**: published from GitHub Actions with npm provenance; same functionality as 0.1.0.
 - **0.1.0**: first release with Business → Verify, UCC Lien → Search and Coverage → Get.

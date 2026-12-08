@@ -1,6 +1,8 @@
 # n8n-nodes-clerkfield
 
-This is an n8n community node for [Clerkfield](https://clerkfield.com). It lets you verify U.S. businesses against official state registries and search UCC liens (financing statements) by business or by lender, inside your n8n workflows.
+Verify a U.S. business against its Secretary of State registry in 50 states and D.C., and search UCC liens by business name in 35 states and D.C. (by lender in 5 of them). Returns Pass, Review or Fail. API documentation: [clerkfield.com/docs](https://clerkfield.com/docs).
+
+This is an n8n community node for [Clerkfield](https://clerkfield.com): it runs those checks inside your n8n workflows.
 
 Clerkfield reads each state's own business registry and UCC filing office and returns the source and the date of the data with every result. It's built for lenders, merchant cash advance funders, brokers and fintech teams doing KYB (know your business).
 
